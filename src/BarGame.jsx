@@ -182,7 +182,7 @@ function BarLife({ applauding = false }) {
     {[{ id: "friends", x: 24, y: 76, line: "Essa música é a nossa! ♫", second: "Só mais um brinde…", color: "#9b476f" }, { id: "date", x: 65, y: 76, line: "Que noite boa… ✨", second: "Dois Velvet Kiss, por favor!", color: "#4c657e" }].map((table, index) => <div key={table.id} className={`social-table social-table-${index}`} style={{ left: `${table.x}%`, top: `${table.y}%` }}>
       <div className="seated-guest seated-left"><GuestSprite outfit={table.color} applauding={applauding}/></div>
       <div className="seated-guest seated-right"><GuestSprite outfit="#74618e" hair="#704334" applauding={applauding}/></div>
-      {applauding && <div className="audience-cheer">{index ? "Bravo! Mais uma!" : "Arrasou, Ester!"}<span>👏 👏 👏</span></div>}
+      {applauding && <div className="audience-cheer">{index ? "Ela tá farmando aura!" : "Arrasou, Ester!"}<span>👏 👏 👏</span></div>}
       <div className="table-speech"><span>{table.line}</span><span>{table.second}</span></div>
       <div className="cafe-table"><i className="table-candle"/><span className="table-drink drink-one">🍸</span><span className="table-drink drink-two">🍹</span></div>
     </div>)}
