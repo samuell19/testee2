@@ -17,7 +17,6 @@ const memories = [
 ];
 const songs = [
   { title: "Genesis", artist: "RAYE", src: "/music/raye-genesis.m4a" },
-  { title: "Dinner & Diatribes", artist: "Hozier", src: "/music/hozier-dinner-diatribes.m4a" },
 ];
 const costumes = [
   { id: "ester", name: "Ester · Padrão", description: "O visual original da Ester, com blusa verde e saia.", sprite: "/characters/ester.png", top: "#88966b", bottom: "#3e452c", shoes: "#594336", trim: "#e8d9ab" },
@@ -217,7 +216,8 @@ export default function BarGame() {
   const [applauding, setApplauding] = useState(false);
   const [muted, setMuted] = useState(false);
   const applauseAudio = useRef(null);
-  useEffect(() => () => applauseAudio.current?.dispose(), []);
+  const performanceAudio = useRef(null);
+  useEffect(() => () => { applauseAudio.current?.dispose(); performanceAudio.current?.pause(); }, []);
   const startApplause = useCallback(() => { setApplauding(true); applauseAudio.current?.play(); }, []);
   const [served, setServed] = useState(0);
   const [costume, setCostume] = useState(costumes[0]);
@@ -233,6 +233,8 @@ export default function BarGame() {
   const endPerformance = (completed = false) => {
     setApplauding(false);
     applauseAudio.current?.stop();
+    performanceAudio.current?.pause();
+    performanceAudio.current = null;
     setPerformance(null);
     setPlayer({ x: 53, y: 70 });
     if (completed && !secretUnlocked) {
@@ -255,6 +257,11 @@ export default function BarGame() {
   const startPerformance = () => {
     applauseAudio.current?.dispose();
     applauseAudio.current = createApplauseAudio();
+    const showAudio = new Audio("/music/nina-simone-spell.m4a");
+    showAudio.volume = .8;
+    showAudio.currentTime = 12;
+    showAudio.play().catch(() => {});
+    performanceAudio.current = showAudio;
     setMuted(false);
     setApplauding(false);
     setPanel(null);
