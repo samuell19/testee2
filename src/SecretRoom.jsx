@@ -41,7 +41,7 @@ export function SecretCorridor({ song, near, arrived }) {
       <path d="M160 523H1080L1160 674H95Z" fill="#6c3157" stroke="#d5aa87" strokeWidth="4"/><path d="M180 535H1060L1115 660H137Z" fill="none" stroke="#ab6485" strokeWidth="2"/>
       <ellipse cx="980" cy="522" rx="150" ry="170" fill="url(#corridor-glow)"/>
       {[230, 350, 470, 590, 710, 830, 950].map((x, i) => <g key={x}><path d={`M${x} 605H${x + 5}V617H${x}Z`} fill="#fff0c3"/><circle cx={x + 2} cy="602" r="3" fill="#ffc990"/><path d={`M${x + 15} ${557 + i % 2 * 7}l5 -3 4 3 -5 4Z`} fill="#d4789d"/></g>)}
-      <text x="740" y="115" textAnchor="middle" fill="#ebc7d4" fontFamily="monospace" fontSize="19" letterSpacing="4">SÓ NÓS DOIS</text>
+      <text x="740" y="115" textAnchor="middle" fill="#ebc7d4" fontFamily="monospace" fontSize="19" letterSpacing="4"></text>
       <g className="corridor-memory corridor-memory-left">
         <rect x="170" y="160" width="190" height="115" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
         <image href="/memoria-foto-04.jpeg" x="178" y="168" width="174" height="99" preserveAspectRatio="xMidYMid slice"/>
@@ -59,7 +59,7 @@ export function SecretCorridor({ song, near, arrived }) {
         <image href="/poster-fantasma-opera.png" x="628" y="151" width="110" height="152" preserveAspectRatio="xMidYMid meet"/>
       </g>
     </svg>
-    <div className="corridor-partner" style={{ left: "82%", top: "84%" }}><SamuelSprite animation={arrived ? "idle" : near ? "waving" : "waiting"}/><span>SAMUEL</span>{(near || arrived) && <div className="partner-whisper">{arrived ? "Ester… quer namorar comigo? ♡" : "Ester, vem cá…"}</div>}</div>
+    <div className="corridor-partner" style={{ left: "82%", top: "84%" }}><SamuelSprite animation={arrived ? "idle" : near ? "waving" : "waiting"}/><span>SAMUEL</span>{(near || arrived) && <div className="partner-whisper">{arrived ? "Oi..." : "Vem cá meu amor.."}</div>}</div>
     <audio ref={audio} src={song.src} loop preload="none"/>
     {createPortal(<button className="corridor-music" aria-pressed={playing} onClick={() => {
       if (playing) { audio.current.pause(); setPlaying(false); }
