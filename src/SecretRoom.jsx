@@ -18,8 +18,12 @@ export function SecretCorridor({ song, near, arrived }) {
   useEffect(() => {
     const player = audio.current;
     player.volume = .1;
+    const startAt = song.startAt || 0;
+    const skipIntro = () => { if (player.currentTime < startAt) player.currentTime = startAt; };
+    player.addEventListener("loadedmetadata", skipIntro, { once: true });
+    try { player.currentTime = startAt; } catch {}
     player.play().then(() => setPlaying(true)).catch(() => {});
-    return () => player.pause();
+    return () => { player.removeEventListener("loadedmetadata", skipIntro); player.pause(); };
   }, []);
   return <>
     <svg className="room-art" viewBox="0 0 1200 700" aria-hidden="true" shapeRendering="crispEdges">

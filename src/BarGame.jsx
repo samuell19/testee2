@@ -20,7 +20,7 @@ const memories = [
 const songs = [
   { title: "Genesis", artist: "RAYE", src: "/music/raye-genesis.m4a" },
 ];
-const corridorSong = { src: "/music/kiss-of-life.m4a" };
+const corridorSong = { src: "/music/kiss-of-life.m4a", startAt: 22 };
 const costumes = [
   { id: "ester", name: "Ester · Padrão", description: "O visual original da Ester, com blusa verde e saia.", sprite: "/characters/ester.png", top: "#88966b", bottom: "#3e452c", shoes: "#594336", trim: "#e8d9ab" },
   { id: "ester-turbante", name: "Ester · Fantasia", description: "Turbante rosa, fantasia e meia-calça clara.", sprite: "/characters/ester-turbante.png", top: "#ed608c", bottom: "#e3d6dd", shoes: "#dd416a", trim: "#ffe1b2" },
