@@ -31,9 +31,9 @@ export function SecretCorridor({ song, near, arrived }) {
       <rect width="1200" height="700" fill="url(#corridor-wall)"/>
       <rect y="460" width="1200" height="240" fill="url(#corridor-floor)"/>
       <path d="M0 455H1200M0 465H1200M0 60H1200" stroke="#b7888e" strokeWidth="3"/>
-      {[240, 420, 600, 780, 960].map((x, i) => <g key={x}>
+      {[170, 360, 600, 840, 1030].map((x, i) => <g key={x}>
         <ellipse cx={x} cy="284" rx="102" ry="150" fill="url(#corridor-glow)"/>
-        <path d={`M${x - 10} 270H${x + 10}V297H${x - 10}Z`} fill="#f4d2a6"/><path d={`M${x} 297V318M${x - 10} 318H${x + 10}`} stroke="#d6a377" strokeWidth="4"/>
+        <path d={`M${x - 10} 340H${x + 10}V367H${x - 10}Z`} fill="#f4d2a6"/><path d={`M${x} 367V388M${x - 10} 388H${x + 10}`} stroke="#d6a377" strokeWidth="4"/>
         <text x={x} y="390" textAnchor="middle" fill="#bf93ab" fontSize="17">{["✦", "♡", "✦", "♡", "✦"][i]}</text>
       </g>)}
       <path d="M35 300H145V593H35Z" fill="#150e20" stroke="#bf9297" strokeWidth="5"/><path d="M43 308H137V585H43Z" fill="#5e3456"/><circle cx="121" cy="450" r="4" fill="#edc894"/>
@@ -43,20 +43,20 @@ export function SecretCorridor({ song, near, arrived }) {
       {[230, 350, 470, 590, 710, 830, 950].map((x, i) => <g key={x}><path d={`M${x} 605H${x + 5}V617H${x}Z`} fill="#fff0c3"/><circle cx={x + 2} cy="602" r="3" fill="#ffc990"/><path d={`M${x + 15} ${557 + i % 2 * 7}l5 -3 4 3 -5 4Z`} fill="#d4789d"/></g>)}
       <text x="740" y="115" textAnchor="middle" fill="#ebc7d4" fontFamily="monospace" fontSize="19" letterSpacing="4">SÓ NÓS DOIS</text>
       <g className="corridor-memory corridor-memory-left">
-        <rect x="100" y="151" width="150" height="102" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
-        <image href="/memoria-foto-04.jpeg" x="108" y="159" width="134" height="86" preserveAspectRatio="xMidYMid slice"/>
+        <rect x="170" y="160" width="190" height="115" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
+        <image href="/memoria-foto-04.jpeg" x="178" y="168" width="174" height="99" preserveAspectRatio="xMidYMid slice"/>
       </g>
       <g className="corridor-memory corridor-memory-center">
-        <rect x="525" y="151" width="150" height="102" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
-        <image href="/poster-horton-quem.png" x="533" y="159" width="134" height="86" preserveAspectRatio="xMidYMid meet"/>
+        <rect x="400" y="160" width="190" height="115" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
+        <image href="/poster-horton-quem.png" x="408" y="168" width="174" height="99" preserveAspectRatio="xMidYMid meet"/>
       </g>
       <g className="corridor-memory corridor-memory-right">
-        <rect x="950" y="151" width="150" height="102" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
-        <image href="/secret-us.jpeg" x="958" y="159" width="134" height="86" preserveAspectRatio="xMidYMid slice"/>
+        <rect x="840" y="160" width="190" height="115" fill="#160e20" stroke="#d5aa87" strokeWidth="7"/>
+        <image href="/secret-us.jpeg" x="848" y="168" width="174" height="99" preserveAspectRatio="xMidYMid slice"/>
       </g>
       <g className="corridor-poster">
-        <rect x="700" y="153" width="220" height="104" fill="#160e20" stroke="#cba3cb" strokeWidth="7"/>
-        <image href="/poster-fantasma-opera.png" x="708" y="161" width="204" height="88" preserveAspectRatio="xMidYMid meet"/>
+        <rect x="620" y="143" width="126" height="168" fill="#160e20" stroke="#cba3cb" strokeWidth="7"/>
+        <image href="/poster-fantasma-opera.png" x="628" y="151" width="110" height="152" preserveAspectRatio="xMidYMid meet"/>
       </g>
     </svg>
     <div className="corridor-partner" style={{ left: "82%", top: "84%" }}><SamuelSprite animation={arrived ? "idle" : near ? "waving" : "waiting"}/><span>SAMUEL</span>{(near || arrived) && <div className="partner-whisper">{arrived ? "Ester… quer namorar comigo? ♡" : "Ester, vem cá…"}</div>}</div>
