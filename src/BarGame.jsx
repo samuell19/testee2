@@ -20,6 +20,7 @@ const memories = [
 const songs = [
   { title: "Genesis", artist: "RAYE", src: "/music/raye-genesis.m4a" },
 ];
+const corridorSong = { src: "/music/kiss-of-life.m4a" };
 const costumes = [
   { id: "ester", name: "Ester · Padrão", description: "O visual original da Ester, com blusa verde e saia.", sprite: "/characters/ester.png", top: "#88966b", bottom: "#3e452c", shoes: "#594336", trim: "#e8d9ab" },
   { id: "ester-turbante", name: "Ester · Fantasia", description: "Turbante rosa, fantasia e meia-calça clara.", sprite: "/characters/ester-turbante.png", top: "#ed608c", bottom: "#e3d6dd", shoes: "#dd416a", trim: "#ffe1b2" },
@@ -348,7 +349,7 @@ export default function BarGame() {
 
   return <main className={`burlesque-game ${performance !== null ? "is-performing" : ""} ${applauding ? "is-applauding" : ""} ${unlocking ? "is-unlocking-room" : ""} ${room === "corridor" && arrived ? "is-meeting" : ""}`}>
     <div className="room-world" style={{ width: worldWidth, left: cameraLeft }}>
-      {room === "wardrobe" ? <WardrobeScenery costume={costume}/> : room === "corridor" ? <SecretCorridor song={song} near={player.x > 62} arrived={arrived}/> : <BarScenery />}
+      {room === "wardrobe" ? <WardrobeScenery costume={costume}/> : room === "corridor" ? <SecretCorridor song={corridorSong} near={player.x > 62} arrived={arrived}/> : <BarScenery />}
       <div className="room-shade" />
       {room === "bar" && <><BarAtmosphere applauding={applauding}/><SecretDoor unlocked={secretUnlocked} unlocking={unlocking}/></>}
       {performance !== null && <StagePerformance costume={costume} onComplete={() => endPerformance(true)} onApplause={startApplause}/>}
