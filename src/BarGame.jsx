@@ -219,7 +219,23 @@ export default function BarGame() {
   const [muted, setMuted] = useState(false);
   const applauseAudio = useRef(null);
   const performanceAudio = useRef(null);
-  useEffect(() => () => { applauseAudio.current?.dispose(); performanceAudio.current?.pause(); }, []);
+  const barBackgroundAudio = useRef(null);
+  useEffect(() => () => { applauseAudio.current?.dispose(); performanceAudio.current?.pause(); barBackgroundAudio.current?.pause(); }, []);
+  useEffect(() => {
+    const audio = barBackgroundAudio.current;
+    if (!audio) return;
+    if (room !== "bar" || performance !== null || unlocking) { audio.pause(); return; }
+    audio.volume = .22;
+    const start = () => audio.play().catch(() => {});
+    start();
+    window.addEventListener("pointerdown", start);
+    window.addEventListener("keydown", start);
+    return () => {
+      window.removeEventListener("pointerdown", start);
+      window.removeEventListener("keydown", start);
+      audio.pause();
+    };
+  }, [room, performance, unlocking]);
   const startApplause = useCallback(() => { setApplauding(true); applauseAudio.current?.play(); }, []);
   const [served, setServed] = useState(0);
   const [costume, setCostume] = useState(costumes[0]);
@@ -341,6 +357,7 @@ export default function BarGame() {
       {canInteract && !panel && performance === null && !unlocking && <button className="interact-prompt" style={{ left: `${player.x}%`, top: `${player.y - 17}%` }} onClick={interact}><kbd>E</kbd> {nearest.name}</button>}
     </div>
     <header className="game-hud"><div className="game-logo"><span className="logo-star">✦</span><span><b>VELVET ROSE</b><small>{room === "wardrobe" ? "CAMARIM · FIGURINO" : room === "corridor" ? "SALA RESERVADA" : "BURLESQUE BAR · PARNAMIRIM"}</small></span></div><div className="hud-memories"><BookHeart size={16}/><span>{memoriesFound.length}/{memories.length} lembranças</span></div></header>
+    <audio ref={barBackgroundAudio} src="/music/dolly-jolene.m4a" loop preload="auto" aria-label="Música ambiente do bar"/>
     {note && <aside className="game-note"><span className="note-light"/>{note}</aside>}
     <section inert={!!panel || performance !== null || unlocking} className="movement-controls" aria-label="Controles de movimento"><button {...directionControl(0, -1)} aria-label="Andar para cima"><ChevronUp/></button><div><button {...directionControl(-1, 0)} aria-label="Andar para a esquerda"><ChevronLeft/></button><button className="control-center" onClick={interact} aria-label="Interagir">E</button><button {...directionControl(1, 0)} aria-label="Andar para a direita"><ChevronRight/></button></div><button {...directionControl(0, 1)} aria-label="Andar para baixo"><ChevronDown/></button></section>
     {performance !== null && <button className="end-performance" onClick={() => endPerformance()}>Encerrar apresentação · Esc</button>}

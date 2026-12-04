@@ -15,7 +15,7 @@ Mantenha a tecla ou o direcional pressionado para correr continuamente. A Ester 
 
 ## Conteúdo
 
-- Música da jukebox: RAYE — “Genesis”. O show da Ester usa um trecho de 24 segundos de Nina Simone — “I Put a Spell on You”.
+- Música ambiente do bar: Dolly Parton — “Jolene”. Música da jukebox: RAYE — “Genesis”. O show da Ester usa um trecho de 24 segundos de Nina Simone — “I Put a Spell on You”.
 - Sete lembranças na cabine do salão, com fotos também nos quadros da decoração.
 - Sala reservada: a porta à esquerda do salão começa trancada. Somente ao concluir o show, a câmera mostra a fechadura se soltando e a porta abrindo; o barman convida Ester para entrar. Um corredor explorável com luzes e trilha baixa leva a Samuel, que faz o pedido de namoro. Recarregar reinicia o jogo.
 - Palco livre: interaja e escolha **Subir ao palco** para uma coreografia de 24 segundos com o figurino atual. O show tem oito poses novas por roupa, entrada, giros no pole central, suspensão, passos, reverência e saída. O final traz a plateia batendo palmas, reações dos funcionários, confetes, brilhos e som de aplausos sintetizado no navegador, com botão para silenciar. Os refletores acompanham o espetáculo, com indicador de progresso e controles discretos. Use Esc ou Encerrar apresentação para sair antes.
