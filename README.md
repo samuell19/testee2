@@ -16,8 +16,8 @@ Mantenha a tecla ou o direcional pressionado para correr continuamente. A Ester 
 ## Conteúdo
 
 - Músicas da jukebox: RAYE — “Genesis” e Hozier — “Dinner & Diatribes”.
-- Três lembranças descobríveis na cabine do salão.
-- Sala reservada: a porta à esquerda do salão começa trancada. Somente ao concluir o show, a câmera mostra a fechadura se soltando e a porta abrindo; o barman convida Ester para entrar. Um corredor explorável com luzes e trilha baixa leva a um personagem provisório representando você. Aproxime-se e interaja para o encontro; o pedido acontece pessoalmente. O SVG provisório está isolado em `src/SecretRoom.jsx` para substituir pelo sprite definitivo. Recarregar reinicia o jogo.
+- Seis lembranças descobríveis na cabine do salão, com fotos também nos quadros da decoração.
+- Sala reservada: a porta à esquerda do salão começa trancada. Somente ao concluir o show, a câmera mostra a fechadura se soltando e a porta abrindo; o barman convida Ester para entrar. Um corredor explorável com luzes e trilha baixa leva a Samuel, que faz o pedido de namoro. Recarregar reinicia o jogo.
 - Palco livre: interaja e escolha **Subir ao palco** para uma coreografia de 24 segundos com o figurino atual. O show tem oito poses novas por roupa, entrada, giros no pole central, suspensão, passos, reverência e saída. O final traz a plateia batendo palmas, reações dos funcionários, confetes, brilhos e som de aplausos sintetizado no navegador, com botão para silenciar. Os refletores acompanham o espetáculo, com indicador de progresso e controles discretos. Use Esc ou Encerrar apresentação para sair antes.
 - Barman baseado na referência enviada, garçom circulando com bandeja, mesas com clientes e pequenas falas. As entregas e os drinks nas mesas acompanham um ciclo de 24 segundos.
 - Camarim explorável: entre pela porta de figurino à direita do salão, caminhe até as roupas e pressione E para vestir. A porta de saída leva de volta ao bar com o look escolhido.

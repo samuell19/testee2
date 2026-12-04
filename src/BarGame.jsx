@@ -8,9 +8,12 @@ import GirlSprite from "./EsterSprite.jsx";
 import { BookHeart, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Disc3, Martini, Music2, Shirt, Theater, LockKeyhole, DoorOpen, Heart, X } from "lucide-react";
 
 const memories = [
-  { image: "/memoria-lado-a-lado.png", title: "Sempre do seu lado", text: "Até nos dias de cólica: plantão do carinho ativado 🐺" },
-  { image: "/memoria-dupla.png", title: "Nós dois contra o mundo", text: "Uma dupla meio de outro planeta, mas que combina demais 👽" },
-  { image: "/memoria-noite.png", title: "Noite sem juízo", text: "A gente brinda, ri e deixa a água pra amanhã 🥂" },
+  { image: "/memoria-foto-01.png", title: "Soneca compartilhada", text: "Carinho, cobertor e uma gatinha no meio de tudo. 🐈" },
+  { image: "/memoria-foto-02.jpeg", title: "A turma reunida", text: "Cada um com seu jeitinho, todos no mesmo lugar. 🐾" },
+  { image: "/memoria-foto-03.jpeg", title: "Soninho confortável", text: "A dona da cama já escolheu sua posição favorita. 💜" },
+  { image: "/memoria-foto-04.jpeg", title: "Retrato de família", text: "Pequena, curiosa e cheia de personalidade. ✨" },
+  { image: "/memoria-foto-05.jpeg", title: "Um cafuné", text: "Aquele carinho que faz qualquer dia ficar melhor. 🐱" },
+  { image: "/memoria-foto-06.jpeg", title: "Chamego", text: "Um colo quentinho e todo o amor do mundo. 💕" },
 ];
 const songs = [
   { title: "Genesis", artist: "RAYE", src: "/music/raye-genesis.m4a" },
@@ -81,8 +84,8 @@ function RoomArt() {
     {/* chandelier and framed art */}
     <path d="M600 34V56M566 56H634M574 56 562 78M590 56 584 82M610 56 616 82M626 56 638 78" stroke="#e8c286" strokeWidth="4"/>
     <g fill="#ffe8ae"><path d="M556 76h12v13h-12zM578 80h12v13h-12zM610 80h12v13h-12zM632 76h12v13h-12z"/></g><g fill="#f58dc8" opacity=".75"><path d="M559 89h6v9h-6zM581 93h6v9h-6zM613 93h6v9h-6zM635 89h6v9h-6z"/></g>
-    <rect x="66" y="113" width="136" height="114" fill="#21142b" stroke="#a57188" strokeWidth="5"/><rect x="74" y="121" width="120" height="98" fill="#532b4c" stroke="#d7aa8b" strokeWidth="3"/><path d="M86 206Q101 177 126 185Q148 152 181 203Z" fill="#8a5478"/><circle cx="143" cy="151" r="14" fill="#edba96"/><path d="M126 147Q143 124 162 147L157 158H131Z" fill="#281627"/><path d="M116 204Q137 172 169 205Z" fill="#b34b84"/><text x="134" y="240" textAnchor="middle" fill="#e5b9cd" fontSize="11" fontFamily="monospace">LA DIVA</text>
-    <rect x="1000" y="108" width="130" height="108" fill="#21142b" stroke="#a57188" strokeWidth="5"/><rect x="1008" y="116" width="114" height="92" fill="#48264d" stroke="#d7aa8b" strokeWidth="3"/><path d="M1020 196Q1042 163 1060 179Q1081 140 1110 194Z" fill="#785079"/><circle cx="1070" cy="151" r="12" fill="#eab48d"/><path d="M1058 149Q1069 132 1084 148L1081 158H1061Z" fill="#241421"/><text x="1065" y="230" textAnchor="middle" fill="#e5b9cd" fontSize="11" fontFamily="monospace">MIDNIGHT</text>
+    <rect x="66" y="113" width="136" height="114" fill="#21142b" stroke="#a57188" strokeWidth="5"/><image href="/memoria-foto-03.jpeg" x="74" y="121" width="120" height="98" preserveAspectRatio="xMidYMid slice"/><text x="134" y="240" textAnchor="middle" fill="#e5b9cd" fontSize="11" fontFamily="monospace">SONINHO</text>
+    <rect x="1000" y="108" width="130" height="108" fill="#21142b" stroke="#a57188" strokeWidth="5"/><image href="/memoria-foto-06.jpeg" x="1008" y="116" width="114" height="92" preserveAspectRatio="xMidYMid slice"/><text x="1065" y="230" textAnchor="middle" fill="#e5b9cd" fontSize="11" fontFamily="monospace">CHAMEGO</text>
 
     <g transform="translate(35.4 139.5) scale(.7)">
     {/* jukebox with neon glass, records, trim and coin slot */}
