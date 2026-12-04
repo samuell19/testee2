@@ -19,6 +19,11 @@
 .is-meeting .character-actions,.is-meeting .control-help { opacity:0;pointer-events:none; }
 .is-unlocking-room .room-world { transition:left 1s ease-in-out; }
 .corridor-partner { position:absolute;z-index:840;width:8.8cqw;height:9.5cqw;transform:translate(-50%,-100%);filter:drop-shadow(2px 3px #160d25); }
+.corridor-memory,.corridor-poster { filter:drop-shadow(3px 4px #170e23); }
+.corridor-memory-left,.corridor-memory-right { transform-box:fill-box;transform-origin:center; }
+.corridor-memory-left { transform:rotate(-3deg); }
+.corridor-memory-right { transform:rotate(3deg); }
+.corridor-poster { transform:rotate(-2deg);transform-box:fill-box;transform-origin:center; }
 .partner-sprite { display:block;width:100%;height:100%;animation:partner-idle 2s ease-in-out infinite alternate; }
 @keyframes partner-idle { to { translate:0 -1px; } }
 .corridor-partner>span { display:block;width:max-content;margin:2px auto;padding:2px 5px;background:#291832;border:1px solid #aa7c96;font:10px 'Pixelify Sans',sans-serif;color:#f5d5df; }
