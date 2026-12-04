@@ -66,7 +66,7 @@ export default function StagePerformance({ costume, onComplete, onApplause }) {
         {[0, 1, 2].map(i => <circle key={i} className="applause-ring" cx="600" cy="326" r="45" fill="none" stroke={i % 2 ? "#ffacd6" : "#ffe5a9"} strokeWidth="2" style={{ animationDelay: `${i * .65}s` }}/>)}
         <g className="finale-banner"><text x="600" y="213" textAnchor="middle">BRAVO, ESTER!</text><text x="600" y="231" textAnchor="middle" className="finale-banner-small">✦ Uma noite para lembrar ✦</text></g>
       </g>}
-      <g className="show-marquee"><text x="600" y="114" textAnchor="middle">ESTER · VELVET ROSE</text><text x="600" y="133" textAnchor="middle" className="show-subtitle">{pose.title}</text></g>
+      <g className="show-marquee"><text x="600" y="114" textAnchor="middle">ESTER · CANTINHO DA ESTER</text><text x="600" y="133" textAnchor="middle" className="show-subtitle">{pose.title}</text></g>
     </svg>
     <div className="show-progress" role="progressbar" aria-label="Apresentação da Ester" aria-valuenow={Math.round(elapsed / DURATION * 100)} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${elapsed / DURATION * 100}%` }}/></div>
   </>;

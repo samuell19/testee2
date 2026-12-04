@@ -111,7 +111,7 @@ function RoomArt() {
     <path d="M820 398V465M1180 398V465" stroke="#d496a7" strokeWidth="3" opacity=".7"/>
     <path d="M827 468H1200V480H827Z" fill="#26152e"/>
     <g transform="translate(0 95) scale(1 .9)"><path d="M862 311 875 287 889 311Z" fill="#78bf9b" stroke="#f0ddb0" strokeWidth="2"/><path d="M873 286 878 276" stroke="#e7b883" strokeWidth="3"/><path d="M900 307 912 287 924 307Z" fill="#a579c5" stroke="#f0ddb0" strokeWidth="2"/></g>
-    <text x="1000" y="438" textAnchor="middle" fill="#ffdaec" fontSize="11" fontFamily="monospace" letterSpacing="2">THE VELVET BAR</text>
+    <text x="1000" y="438" textAnchor="middle" fill="#ffdaec" fontSize="11" fontFamily="monospace" letterSpacing="2">CANTINHO DA ESTER</text>
 
     {/* entrance to the dressing room */}
     <g>
@@ -357,7 +357,7 @@ export default function BarGame() {
       {performance === null && !unlocking && activeSpots.map(spot => { const Icon = spot.id === "secret" && secretUnlocked ? DoorOpen : spot.icon; const near = nearest?.id === spot.id && canInteract; return <button key={spot.id} className={`world-hotspot ${near ? "is-near" : ""} ${spot.id === "secret" && secretUnlocked ? "has-surprise" : ""}`} style={{ left: `${spot.x}%`, top: `${spot.y - 8}%` }} onClick={() => openSpot(spot)} aria-label={`Explorar: ${spot.name}`}><i><Icon size={16}/></i><span>{spot.name}</span></button>; })}
       {canInteract && !panel && performance === null && !unlocking && <button className="interact-prompt" style={{ left: `${player.x}%`, top: `${player.y - 17}%` }} onClick={interact}><kbd>E</kbd> {nearest.name}</button>}
     </div>
-    <header className="game-hud"><div className="game-logo"><span className="logo-star">✦</span><span><b>VELVET ROSE</b><small>{room === "wardrobe" ? "CAMARIM · FIGURINO" : room === "corridor" ? "SALA RESERVADA" : "BURLESQUE BAR · PARNAMIRIM"}</small></span></div><div className="hud-memories"><BookHeart size={16}/><span>{memoriesFound.length}/{memories.length} lembranças</span></div></header>
+    <header className="game-hud"><div className="game-logo"><span className="logo-star">✦</span><span><b>CANTINHO DA ESTER</b><small>{room === "wardrobe" ? "CAMARIM · FIGURINO" : room === "corridor" ? "SALA RESERVADA" : "BURLESQUE BAR · PARNAMIRIM"}</small></span></div><div className="hud-memories"><BookHeart size={16}/><span>{memoriesFound.length}/{memories.length} lembranças</span></div></header>
     <audio ref={barBackgroundAudio} src="/music/dolly-jolene.m4a" loop preload="auto" aria-label="Música ambiente do bar"/>
     {note && <aside className="game-note"><span className="note-light"/>{note}</aside>}
     <section inert={!!panel || performance !== null || unlocking} className="movement-controls" aria-label="Controles de movimento"><button {...directionControl(0, -1)} aria-label="Andar para cima"><ChevronUp/></button><div><button {...directionControl(-1, 0)} aria-label="Andar para a esquerda"><ChevronLeft/></button><button className="control-center" onClick={interact} aria-label="Interagir">E</button><button {...directionControl(1, 0)} aria-label="Andar para a direita"><ChevronRight/></button></div><button {...directionControl(0, 1)} aria-label="Andar para baixo"><ChevronDown/></button></section>

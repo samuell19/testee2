@@ -1,4 +1,4 @@
-# Velvet Rose
+# Cantinho da Ester
 
 Um jogo de exploração em pixel art ambientado em um bar burlesco roxo em Parnamirim. A personagem pode andar pelo salão, conversar com o barman, visitar o palco, escolher músicas na jukebox e descobrir lembranças.
 
