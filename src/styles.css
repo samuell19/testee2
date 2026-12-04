@@ -178,6 +178,7 @@ button:focus-visible { outline:2px solid var(--gold);outline-offset:3px; }
 .panel-close { position:absolute;z-index:2;top:12px;right:12px;display:grid;place-items:center;width:32px;height:32px;background:#382044;border:1px solid #a458ad;color:#f7c5e7; }
 .panel-kicker { display:flex;align-items:center;gap:8px;margin:0 42px 12px 0;color:#ffc4e6;font-size:16px;letter-spacing:2px; }
 .game-panel h2 { margin:0 30px 10px 0;color:#f7d2e9;font:700 23px 'Pixelify Sans',sans-serif;line-height:1.25;text-shadow:2px 2px #682969; }
+.memory-intro { margin:8px 0 12px;color:#d8c6e1;font-size:14px;line-height:1.35; }
 .panel-description { margin:12px 0 18px;color:#d8c6e1;font-size:19px;line-height:1.25; }
 .song-list { display:grid;gap:8px;margin:20px 0; }
 .song-choice { display:flex;align-items:center;gap:12px;padding:10px 12px;background:#301c40;border:2px solid #593468;text-align:left; }
