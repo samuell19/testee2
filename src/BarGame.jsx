@@ -81,11 +81,9 @@ function RoomArt() {
     <ellipse cx="600" cy="173" rx="28" ry="14" fill="url(#lamp)" opacity=".7"/>
     <path d="M589 369H611V375H589Z" fill="#e7bb8e"/>
 
-    {/* chandelier and framed art */}
+    {/* chandelier */}
     <path d="M600 34V56M566 56H634M574 56 562 78M590 56 584 82M610 56 616 82M626 56 638 78" stroke="#e8c286" strokeWidth="4"/>
     <g fill="#ffe8ae"><path d="M556 76h12v13h-12zM578 80h12v13h-12zM610 80h12v13h-12zM632 76h12v13h-12z"/></g><g fill="#f58dc8" opacity=".75"><path d="M559 89h6v9h-6zM581 93h6v9h-6zM613 93h6v9h-6zM635 89h6v9h-6z"/></g>
-    <rect x="66" y="113" width="136" height="114" fill="#21142b" stroke="#a57188" strokeWidth="5"/><image href="/memoria-foto-03.jpeg" x="74" y="121" width="120" height="98" preserveAspectRatio="xMidYMid slice"/><text x="134" y="240" textAnchor="middle" fill="#e5b9cd" fontSize="11" fontFamily="monospace">SONINHO</text>
-    <rect x="1000" y="108" width="130" height="108" fill="#21142b" stroke="#a57188" strokeWidth="5"/><image href="/memoria-foto-06.jpeg" x="1008" y="116" width="114" height="92" preserveAspectRatio="xMidYMid slice"/><text x="1065" y="230" textAnchor="middle" fill="#e5b9cd" fontSize="11" fontFamily="monospace">CHAMEGO</text>
 
     <g transform="translate(35.4 139.5) scale(.7)">
     {/* jukebox with neon glass, records, trim and coin slot */}
